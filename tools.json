@@ -1,0 +1,55 @@
+[
+  {
+    "name": "senat_fr_list_senators",
+    "description": "List sitting members of the French Senate (Sénat), optionally filtered by name, political group code (short label such as \"SER\", \"RDPI\", \"UCI\", \"CRCE-K\", \"Les Républicains\"), constituency (département) or committee. Returns matricule, name, group, constituency, series and committees.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Part of the senator's first or last name."
+        },
+        "group": {
+          "type": "string",
+          "description": "Group code or short label, e.g. \"SER\", \"UCI\", \"Les Républicains\"."
+        },
+        "constituency": {
+          "type": "string",
+          "description": "Département name, e.g. \"Paris\", \"Hauts-de-Seine\"."
+        },
+        "committee": {
+          "type": "string",
+          "description": "Words in a committee name, e.g. \"finances\", \"affaires sociales\"."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max senators returned (1-400, default 50)."
+        }
+      }
+    }
+  },
+  {
+    "name": "senat_fr_get_senator",
+    "description": "Get one French senator by matricule (e.g. \"19591F\" from senat_fr_list_senators): group, constituency, every committee, study group and other body seat, plus the Senate profile page link.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "matricule": {
+          "type": "string",
+          "description": "Senator matricule, e.g. \"19591F\"."
+        }
+      },
+      "required": [
+        "matricule"
+      ]
+    }
+  },
+  {
+    "name": "senat_fr_list_groups",
+    "description": "List the political groups of the French Senate with the number of sitting senators in each.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {}
+    }
+  }
+]

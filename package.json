@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-senat-fr",
+  "version": "0.1.0",
+  "description": "Sénat (French Senate) senators MCP.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-senat-fr": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "senat-fr"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-senat-fr.git"
+  },
+  "mcpName": "io.github.pipeworx-io/senat-fr",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "senat-fr",
+    "gatewaySlug": "senat-fr",
+    "sourceHash": "v1-f52f881b24c9f2e939adc54a4979bada92ae2d52079b5e8b5fd963ea486f0687",
+    "sourceCommit": "abe760c740667367ada0e70692a0690f8ef79304"
+  }
+}
